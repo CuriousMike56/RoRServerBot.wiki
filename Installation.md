@@ -1,3 +1,8 @@
+# Table of Contents
+
+- [Introduction](#introduction)
+- [Requirements](#requirements)
+
 # Introduction
 
 This page will guide you though the setup of the Rigs of Rods multiplayer bot.
