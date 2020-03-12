@@ -29,9 +29,25 @@ First, Download the latest version of Python 2.7 (2.7.17) for your OS type (64-b
 
 Once downloaded, double-click to run the setup.
 
-The setup will first ask you to install for just you or all users. Leave the default selected and press Next.
+The setup will first ask you to install for just you or all users. Leave the default selected and click Next.
 
 ![Python1](https://i.imgur.com/OQEemux.png)
+
+By default, Python will be installed to `C:\Python27`. It is recommended to install to the default directory as it'll save you from doing an extra step later.
+Click Next.
+
+![Python2](https://i.imgur.com/aWmoCxt.png)
+
+Leave the default options selected and click Next.
+
+![Python3](https://i.imgur.com/vJUT8sS.png)
+
+The installation of Python will begin. Once finished, click Next and restart your PC when prompted.
+
+![Python4](https://i.imgur.com/mG9gdSb.png)
+
+![Python5](https://i.imgur.com/gEdLFyX.png)
+
 
 
 
