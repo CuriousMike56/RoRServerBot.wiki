@@ -31,7 +31,7 @@ Once downloaded, double-click to run the setup.
 
 The setup will first ask you to install for just you or all users. Leave the default selected and press Next.
 
-[Python1](/images/Python1.png)
+[Python1](images\Python1.png)
 
 
 
