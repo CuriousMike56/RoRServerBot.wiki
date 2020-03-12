@@ -3,14 +3,36 @@
 # Table of Contents
 
 - [Introduction](#introduction)
-- [Requirements](#requirements)
+- [Prerequisites](#prerequisites)
 
 # Introduction
 
-This page will guide you though the setup of the Rigs of Rods multiplayer bot.
+This page will guide you though the setup of the Rigs of Rods multiplayer bot. 
+This tutorial assumes you have a RoRNet 2.42 server already setup and running. If not, see the [Multiplayer server setup page](https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/).
 
-# Requirements
-- RoRNet 2.42 multiplayer server (https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/)
+# Prerequisites
+
+- RoRNet 2.42 multiplayer server 
 - Python 2.7.3 - 2.7.17
 - IRC server (highly recommended, but optional)
 - A brain, some basic computer knowledge, and some patience
+
+# Windows 
+
+## Installing Python
+
+First, Download the latest version of Python 2.7 (2.7.17) for your OS type (64-bit or 32-bit):
+
+[64-bit](https://www.python.org/ftp/python/2.7.17/python-2.7.17.amd64.msi)
+
+[32-bit](https://www.python.org/ftp/python/2.7.17/python-2.7.17.msi)
+
+Once downloaded, double-click to run the setup.
+
+The setup will first ask you to install for just you or all users. Leave the default selected and press Next.
+
+[Python1](/images/Python1.png)
+
+
+
+
