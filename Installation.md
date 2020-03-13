@@ -61,6 +61,9 @@ The installation of Python will begin. Once finished, click Next and restart you
 
 ![Python5](https://i.imgur.com/gEdLFyX.png)
 
+Python has been installed. 
+
+# Downloading the bot 
 
 
 
