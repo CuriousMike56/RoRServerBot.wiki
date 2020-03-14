@@ -90,9 +90,9 @@ In the bot directory, right click `start_bot.bat` then click `Edit` to open the 
 
 If you get a Windows SmartScreen warning, click `More info` then  `Run anyway`:
 
-[SmartScreen](https://i.imgur.com/2V2uBgh.png)
+![SmartScreen](https://i.imgur.com/2V2uBgh.png)
 
-[Notepad](https://i.imgur.com/yCTiYLJ.png)
+![Notepad](https://i.imgur.com/yCTiYLJ.png)
 
 If you installed Python into a different location, for example `C:\Program Files\Python27\python.exe`, change `C:\Python27\python.exe` to that directory. Example:
 
@@ -120,7 +120,7 @@ Finally, to start the bot, double-click `start_bot.bat`.
 
 If everything has been setup correctly, after a few seconds the bot should connect to IRC (if enabled) and join the server!
 
-[BotStarted](https://i.imgur.com/qwL59eR.png)
+![BotStarted](https://i.imgur.com/qwL59eR.png)
 
 # Linux installation
 
