@@ -118,6 +118,10 @@ To setup the bot's configuration, see the [Configuration](https://github.com/Cur
 
 Finally, to start the bot, double-click `start_bot.bat`.
 
+If you get a Windows SmartScreen warning, click `More info` then  `Run anyway`:
+
+![SmartScreen](https://i.imgur.com/2V2uBgh.png)
+
 If everything has been setup correctly, after a few seconds the bot should connect to IRC (if enabled) and join the server!
 
 ![BotStarted](https://i.imgur.com/qwL59eR.png)
