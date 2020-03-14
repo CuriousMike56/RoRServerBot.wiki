@@ -4,6 +4,15 @@
 
 - [Introduction](#introduction)
 - [Prerequisites](#prerequisites)
+- [IRC server](#irc-server)
+- [Windows installation](#windows-installation)
+  * [Installing Python](#installing-python)
+  * [Downloading the bot](#downloading-the-bot)
+  * [Different Python directory](#different-python-directory)
+  * [Configuration](#configuration)
+  * [Running the bot](#running-the-bot)
+- [Linux installation](#linux-installation)
+- [Troubleshooting](#troubleshooting)
 
 # Introduction
 
@@ -63,9 +72,59 @@ The installation of Python will begin. Once finished, click Next and restart you
 
 Python has been installed. 
 
-# Downloading the bot 
+## Downloading the bot 
 
-Download the latest version of the bot from the [Releases](https://github.com/CuriousMike56/RoRServerBot/releases) page. 
+Download the latest release zip from the [Releases](https://github.com/CuriousMike56/RoRServerBot/releases) page. 
+
+Extract the zip into a new directory that's easy to access, preferably in the same folder as your server files:
+
+![Extracted](https://i.imgur.com/0KfIAkf.png)
+
+## Different Python directory
+
+This step is only required if you installed Python into a different directory. 
+
+If you installed Python in the default directory (`C:\Python27`), skip this section.
+
+In the bot directory, right click `start_bot.bat` then click `Edit` to open the file in Notepad.
+
+If you get a Windows SmartScreen warning, click `More info` then  `Run anyway`:
+
+[SmartScreen](https://i.imgur.com/2V2uBgh.png)
+
+[Notepad](https://i.imgur.com/yCTiYLJ.png)
+
+If you installed Python into a different location, for example `C:\Program Files\Python27\python.exe`, change `C:\Python27\python.exe` to that directory. Example:
+
+```
+C:\Python27\python.exe -B services_start.py
+pause
+```
+
+would become
+
+```
+C:\Program Files\Python27\python.exe -B services_start.py
+pause
+```
+
+Save and close the file. 
+
+## Configuration
+
+To setup the bot's configuration, see the [Configuration](https://github.com/CuriousMike56/RoRServerBot/wiki/Configuration) page. Once you're done configuring, return to this page to run the bot.
+
+## Running the bot 
+
+Finally, to start the bot, double-click `start_bot.bat`.
+
+If everything has been setup correctly, after a few seconds the bot should connect to IRC (if enabled) and join the server!
+
+[BotStarted](https://i.imgur.com/qwL59eR.png)
+
+# Linux installation
+
+# Troubleshooting
 
 
 
