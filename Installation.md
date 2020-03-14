@@ -65,6 +65,8 @@ Python has been installed.
 
 # Downloading the bot 
 
+Download the latest version of the bot from the [Releases](https://github.com/CuriousMike56/RoRServerBot/releases) page. 
+
 
 
 
