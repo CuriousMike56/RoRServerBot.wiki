@@ -168,6 +168,8 @@ To disable IRC, remove the `<!--` before and `-->` after `<skip_irc/>`:
 	<skip_irc/>
 ```
 
+Otherwise, leave the line commented out and continue on.
+
 ```
 <server host="example.com" port="6667" />
 ```
@@ -214,4 +216,78 @@ If the IRC server hostname uses IPV6, set this to `yes`. In most cases, leave it
 
 # RoRclient
 
+```
+	<RoRclients>
+		<RoRclient id="myServer1" enabled="yes">
+			<server host="example.com" port="12000" password="" />
+			<user name="services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+			<irc channel="#ror-server" />
+			<admins>
+				<admin username="" password="" />
+			</admins>
+			<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
+				<announcement>Hi, I'm an announcement</announcement>
+				<announcement>And I'm the second announcement.</announcement>
+				<announcement>And I'm the last one. After me, you'll see number 1 again</announcement>
+			</announcements>
+		</RoRclient>
+	</RoRclients>
+```
+
+This section defines the RoR servers the bot will  join. 
+
+**IMPORTANT: Do NOT attempt to connect the bot to servers you do not own. Your bot will be banned.**
+
+You can connect to multiple servers by copying the `<RoRclient` - `</RoRclient>` syntax. Example:
+
+```
+	<RoRclients>
+		<RoRclient id="myServer1" enabled="yes">
+			<server host="example.com" port="12000" password="" />
+			<user name="services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+			<irc channel="#first-server" />
+			<admins>
+				<admin username="" password="" />
+			</admins>
+			<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
+				<announcement>Hi, I'm an announcement</announcement>
+				<announcement>And I'm the second announcement.</announcement>
+				<announcement>And I'm the last one. After me, you'll see number 1 again</announcement>
+			</announcements>
+		</RoRclient>
+		<RoRclient id="myServer2" enabled="yes">
+			<server host="example.com" port="12001" password="" />
+			<user name="services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+			<irc channel="#second-server" />
+			<admins>
+				<admin username="" password="" />
+			</admins>
+			<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
+				<announcement>Hi, I'm an announcement</announcement>
+				<announcement>And I'm the second announcement.</announcement>
+				<announcement>And I'm the last one. After me, you'll see number 1 again</announcement>
+			</announcements>
+		</RoRclient>
+	</RoRclients>
+```
+
+```
+<RoRclient id="myServer1" enabled="yes">
+```
+
+The 'internal' name of your server and if the server is enabled. Use underscores or hyphens instead of spaces.
+
+```
+<server host="example.com" port="12000" password="" />
+```
+
+Server connection info. Use the same hostname/port RoR connects with. If your server is private, make sure you set the password here. 
+
+```
+<user name="services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+```
+
+The username, token, and language the bot will use in RoR.
+
+For an explanation on how to use the token, see [UPDATE LINK - Making the bot a server admin](#temp).
 
