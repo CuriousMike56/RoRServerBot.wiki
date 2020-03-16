@@ -291,3 +291,32 @@ The username, token, and language the bot will use in RoR.
 
 For an explanation on how to use the token, see [UPDATE LINK - Making the bot a server admin](#temp).
 
+```
+<irc channel="#ror-server" />
+```
+
+IRC channel to join, if enabled.
+
+```
+<admins>
+	<admin username="" password="" />
+</admins>
+```
+
+This defines 'per-server' admins, or people who only have moderation access to that specific server. If only one person (you) will be a bot (global) admin, you can ignore this. 
+
+```
+<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
+	<announcement>Hi, I'm an announcement</announcement>
+	<announcement>And I'm the second announcement.</announcement>
+	<announcement>And I'm the last one. After me, you'll see number 1 again</announcement>
+</announcements>
+```
+
+Here you can set messages the bot will repeat after a specified time. Default is 10 minutes per message.
+
+# End 
+
+You've reached the end of the configuration file. Your bot should now be ready to use.  **[Return to Installation page](Installation)**
+
+
