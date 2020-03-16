@@ -1,5 +1,3 @@
-# Bot configuration 
-
 # Table of Contents
 
 - [Opening the file](#opening-the-file)
