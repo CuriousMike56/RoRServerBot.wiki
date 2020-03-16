@@ -1,6 +1,13 @@
 # Bot configuration 
 
-**Work in Progress!**
+# Table of Contents
+
+- [Opening the file](#opening-the-file)
+- [Default configuration](#default-configuration)
+- [General](#general)
+- [IRCclient](#ircclient)
+- [RoRclient](#rorclient)
+- [End](#end)
 
 The bot's configuration file, `configuration.xml`, uses the XML format. This page will guide you through each section.
 
