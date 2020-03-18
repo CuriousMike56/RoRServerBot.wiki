@@ -23,6 +23,24 @@ To open `configuration.xml`, right click the file then click `Edit`:
 
 This will open the configuration file in Notepad. 
 
+## Linux 
+
+With your bot folder open in a terminal, type the following to rename `configuration-example.xml` to `configuration.xml`:
+
+```
+mv configuration-example.xml configuration.xml
+```
+
+To open `configuration.xml`, use `nano`:
+
+```
+nano configuration.xml
+```
+
+You can also use a graphical editor, such as Ubuntu's default Text Editor.
+
+![UbuntuTextEditor](https://i.imgur.com/3iIxoxa.png)
+
 # Default configuration
 
 ```
