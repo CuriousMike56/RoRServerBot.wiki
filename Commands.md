@@ -3,7 +3,6 @@
 - [In-game](#in-game)
 - [IRC](#irc)
 
-
 # In-game 
 
 These commands can only be used in RoR. 
@@ -51,7 +50,7 @@ UID is the player ID, it is shown using `!pl` or `!list`.
 | !disconnect    | (Global admin only) Disconnects from a RoR server.                                                                                                                                                | !disconnect                              |
 | !shutdown      | (Global admin only) Disconnects from all servers and closes the bot.                                                                                                                              | !shutdown                                |
 | !msg           | (Server admin only) Sends a message to the server. Includes your IRC username.                                                                                                                    | !msg Hello world!                        |
-| !rawmsg        | (Server admin only) Sends a message to the server as the bot.                                                                                                                                     | !rawmsg Hello world!                     |
+| !rawmsg        | (Server admin only) Sends a message to the server as the bot.   Can also be used for some in-game commands.                                                                                                                             | !rawmsg Hello world!  or !rawmsg !motd                    |
 | !say           | (Server admin only) Sends a message as the host. Can be used to privately message players.                                                                                                        | !say message or !say UID private message |
 | !pl            | Displays player list with current vehicles                                                                                                                                                        | !pl                                      |
 | !list          | Displays a simplified player list (useful if you just need the UID)                                                                                                                               | !list                                    |
@@ -65,4 +64,5 @@ UID is the player ID, it is shown using `!pl` or `!list`.
 | !stats         | Returns various server stats. May not be accurate.                                                                                                                                                | !stats                                   |
 | !serverlist    | (Global admin only) Returns a list of servers the bot is connected to.                                                                                                                            | !serverlist                              |
 | !admins        | (Global admin only) Returns a list of users authenticated with the bot as a private message.                                                                                                      | !admins                                  |
+| !fps       | Returns current bot FPS.                                                                                                      | !fps                              |
 
