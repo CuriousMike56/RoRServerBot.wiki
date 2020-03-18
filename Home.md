@@ -1,12 +1,10 @@
 Welcome to the wiki for the Rigs of Rods Multiplayer Bot!
 
-This wiki is a work in progress.
-
 Pages:
 
-[Installation](Installation)
+[Installation](Installation) - Start here
 
-[Commands](Commands)
+[Configuration](Configuration) - A guide on editing your bot's configuration
 
-[Configuration](Configuration)
+[Commands](Commands)  - A list of all commands.
 
