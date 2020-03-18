@@ -252,7 +252,7 @@ If the IRC server hostname uses IPV6, set this to `yes`. In most cases, leave it
 	<RoRclients>
 		<RoRclient id="myServer1" enabled="yes">
 			<server host="example.com" port="12000" password="" />
-			<user name="services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+			<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
 			<irc channel="#ror-server" />
 			<admins>
 				<admin username="" password="" />
@@ -276,7 +276,7 @@ You can connect to multiple servers by copying the `<RoRclient` - `</RoRclient>`
 	<RoRclients>
 		<RoRclient id="myServer1" enabled="yes">
 			<server host="example.com" port="12000" password="" />
-			<user name="services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+			<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
 			<irc channel="#first-server" />
 			<admins>
 				<admin username="" password="" />
@@ -289,7 +289,7 @@ You can connect to multiple servers by copying the `<RoRclient` - `</RoRclient>`
 		</RoRclient>
 		<RoRclient id="myServer2" enabled="yes">
 			<server host="example.com" port="12001" password="" />
-			<user name="services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+			<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
 			<irc channel="#second-server" />
 			<admins>
 				<admin username="" password="" />
