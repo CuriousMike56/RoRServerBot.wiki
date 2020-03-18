@@ -28,7 +28,7 @@ This tutorial assumes you have a RoRNet 2.42 server already setup and running. I
 
 # Prerequisites
 
-- Windows or APT-based (e.g. Ubuntu) system
+- Windows or APT-based (e.g. Ubuntu) Linux system
 - RoRNet 2.42 multiplayer server 
 - Python 2.7.3 - 2.7.17
 - IRC server (highly recommended, but optional)
