@@ -321,7 +321,9 @@ Server connection info. Use the same hostname/port RoR connects with. If your se
 
 The username, token, and language the bot will use in RoR.
 
-For an explanation on how to use the token, see [UPDATE LINK - Making the bot a server admin](#temp).
+For an explanation on how to use the token, see [Making the bot a server admin](Installation#making-the-bot-a-server-admin).
+
+**IMPORTANT: Do NOT use the default token to make your bot admin! This is the unhashed token, anyone could copy it into their RoR settings and become admin on your server!**
 
 ```
 <irc channel="#ror-server" />

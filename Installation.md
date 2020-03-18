@@ -15,9 +15,13 @@
   * [Checking Python version](#checking-python-version)
   * [Downloading the bot](#downloading-the-bot-1)
   * [Configuration](#configuration-1)
+  * [Running the bot](#running-the-bot-1)
+- [Bot identification](#bot-identification)
+- [Making the bot a server admin](#making-the-bot-a-server-admin)
 - [Troubleshooting](#troubleshooting)
   * [Bot doesn't connect to IRC](#bot-doesn-t-connect-to-irc)
   * [Bot doesn't join RoR server](#bot-doesn-t-join-ror-server)
+  * [Other errors](#other-errors)
 
 # Introduction
 
@@ -259,12 +263,81 @@ If everything has been setup correctly, after a few seconds the bot should conne
 
 ![IRC](https://i.imgur.com/OLD1ckq.png)
 
+# Bot identification
+
+In order to use admin-only commands in IRC, you must first authenticate with the bot. 
+
+Type the following in IRC:
+
+```
+/msg botName identify aUsername aPassword
+```
+
+`botName` being the name of your bot and `aUsername aPassword` being the login info you set in `configuration.xml`.
+
+If successful, the bot will reply
+
+```
+[syst] You are now identified as global admin
+```
+
+If login fails, make sure you've set the correct info in your configuration file.
+
+# Making the bot a server admin 
+
+In order for the bot to use moderation commands such as `!kick` or `!ban`, the bot must be an admin on your server. 
+
+First, open `configuration.xml` and find the following in the `RoRclient` section:
+
+```
+<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
+```
+
+The token is like a password, it must be unique. To make it as unique as possible,  use [guidgenerator.com](https://guidgenerator.com/) to generate a GUID.
+
+Replace `token="515cf64ec28c445ca5786ec7122d7154"` with the GUID you generated. Example:
+
+```
+token="49b861b0-f5a1-4e1f-a5e5-461339bcdeb1" 
+```
+
+**IMPORTANT: Do NOT use the example tokens to make your bot admin! This is the unhashed token, anyone could copy it into their RoR settings and become admin on your server!**
+
+Save the file and launch the bot. 
+
+Now open your server's log file (located in `logs\server.log`) and search for your bot's username. You should find the following:
+
+```
+New client: TestBot (en_US), using RoR_bot 2020.03, with token 7D2655CFF4038F1C67E40313F4B1676B27E05116
+```
+
+`7D2655CFF4038F1C67E40313F4B1676B27E05116` is your bot's hashed token. Copy it as you'll need it for the next step.
+
+Now open your server's auth file (located in `config\server.auth`) and add the following to the bottom of the file:
+
+```
+9 7D2655CFF4038F1C67E40313F4B1676B27E05116 botName
+```
+
+Replace `7D2655CFF4038F1C67E40313F4B1676B27E05116` with your hashed token and `botName` with your bot's username.
+
+Save the file and restart your server. Your bot should now be admin!
+
+![BotAdmin](https://i.imgur.com/aORWfzC.png)
+
 # Troubleshooting
 
 ## Bot doesn't connect to IRC
 
+If the bot fails to connect to IRC, check your configuration's IRCclient section. Use the same settings in your IRC client to make sure they're correct.
+
 ## Bot doesn't join RoR server 
 
+If the bot fails to connect to your RoR server, check the info in your configuration's RoRclient section. To test the same settings in-game, click `Multiplayer` -> `Direct IP`. and try connecting yourself using the same settings.
+
+## Other errors
+
+If you receive an error not listed here, please create a thread in [the correct support subforum](https://forum.rigsofrods.org/forums/webservices-support.9/) or join  [our Discord server](https://discord.gg/rigsofrods) and describe your issue in the #support channel. Thanks!
 
 
 
