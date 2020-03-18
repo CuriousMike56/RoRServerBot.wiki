@@ -21,6 +21,7 @@ This tutorial assumes you have a RoRNet 2.42 server already setup and running. I
 
 # Prerequisites
 
+- Windows or APT-based (e.g. Ubuntu) system
 - RoRNet 2.42 multiplayer server 
 - Python 2.7.3 - 2.7.17
 - IRC server (highly recommended, but optional)
@@ -78,7 +79,7 @@ Download the latest release zip from the [Releases](https://github.com/CuriousMi
 
 Extract the zip into a new directory that's easy to access, preferably in the same folder as your server files:
 
-![Extracted](https://i.imgur.com/0KfIAkf.png)
+![Extracted](https://i.imgur.com/MTiSSNv.png)
 
 ## Different Python directory
 
@@ -126,9 +127,106 @@ If everything has been setup correctly, after a few seconds the bot should conne
 
 ![BotStarted](https://i.imgur.com/qwL59eR.png)
 
+![IRC](https://i.imgur.com/OLD1ckq.png)
+
 # Linux installation
 
+For this tutorial I will assume you're running on a APT-based system (e.g. Ubuntu), have `sudo` (root) access and have `wget`/`unzip` installed.
+
+## Checking Python version
+
+Open a terminal (CTRL+ALT+T) and type `python2`.  The output depends on your system/Linux distribution.
+
+If you receive the following, Python 2.7 is already installed, you can continue onto the next section.
+
+```
+Python 2.7.17 (default, Nov  7 2019, 10:07:09) 
+[GCC 9.2.1 20191008] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+```
+
+If Python 2.7 isn't installed, you will receive the following:
+
+```
+Command 'python2' not found, but can be installed with:
+
+sudo apt install python2          # version 2.7.17-1, or
+sudo apt install python2-minimal  # version 2.7.17-1
+```
+
+Install Python 2.7 by executing:
+
+```
+sudo apt install python2
+```
+
+Once installed, test it by typing `python2`.  You should now receive the same welcome message as the first example. 
+
+To exit Python, type `quit()`.
+
+## Downloading the bot 
+
+First, create a directory where you want the bot files to be located. For this tutorial, I will create a folder in my home directory:
+
+```
+cd ~
+mkdir RoRServerBot
+```
+
+Change into that directory:
+
+```
+cd RoRServerBot
+```
+
+In a web browser, open the [Releases](https://github.com/CuriousMike56/RoRServerBot/releases) page.
+
+Right click the link to the latest release zip (`RoRServerBot-2020.03.zip`  at the time of writing) and click `Copy link location`
+
+Return to the terminal and type the following to download the release zip:
+
+```
+wget <zip link>
+```
+
+Replace `<zip link>` with the link you copied earlier. Example:
+
+```
+wget https://github.com/CuriousMike56/RoRServerBot/releases/download/2020.03/RoRServerBot-2020.03.zip
+```
+
+Once downloaded, Extract the zip contents:
+
+```
+unzip RoRServerBot-2020.03.zip
+```
+
+Replace ` RoRServerBot-2020.03.zip` with the latest release name.
+
+You should now have the bot files in the directory you created earlier. Confirm by typing `dir`:
+
+```
+configuration-example.xml  README.md	  RoRServerBot-2020.03.zip  TruckToName.py
+ircclient.py	   recordings	  services_start.py
+IRC_client.py	   RoR_client.py  start_bot.bat
+irclib.py	   RoRnet.py	  truckname\ extractor
+```
+
+Delete the zip as its no longer required:
+
+```
+rm RoRServerBot-2020.03.zip 
+```
+
+## Configuration
+
+To setup the bot's configuration, see the [Configuration](https://github.com/CuriousMike56/RoRServerBot/wiki/Configuration) page. Once you're done configuring, return to this page to run the bot.
+
 # Troubleshooting
+
+## Bot doesn't connect to IRC
+
+## Bot doesn't join RoR server 
 
 
 
