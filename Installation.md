@@ -201,7 +201,7 @@ Once downloaded, Extract the zip contents:
 unzip RoRServerBot-2020.03.zip
 ```
 
-Replace ` RoRServerBot-2020.03.zip` with the latest release name.
+Replace ` RoRServerBot-2020.03.zip` with the latest release name if required.
 
 You should now have the bot files in the directory you created earlier. Confirm by typing `dir`:
 

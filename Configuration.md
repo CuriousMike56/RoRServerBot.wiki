@@ -11,6 +11,12 @@ The bot's configuration file, `configuration.xml`, uses the XML format. This pag
 
 # Opening the file
 
+## Windows
+
+First, rename `configuration-example.xml` to `configuration.xml`:
+
+![Rename](https://i.imgur.com/PYytmNZ.gif)
+
 To open `configuration.xml`, right click the file then click `Edit`:
 
 ![ConfigEdit](https://i.imgur.com/6kMvB7l.png)
