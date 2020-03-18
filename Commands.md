@@ -1,5 +1,9 @@
 # Table of Contents
 
+- [In-game](#in-game)
+- [IRC](#irc)
+
+
 # In-game 
 
 These commands can only be used in RoR. 
@@ -37,4 +41,28 @@ Commands labeled (Admin only) requires you to be a server admin or moderator to 
 
 These commands can only be used in IRC. Not available if IRC is disabled. 
 
-Commands labeled (Admin only) requires you to be authenticated with the bot to use them.
+Commands labeled (Server admin only) requires you to be a per-server admin, and (Global admin only) requires you to be a global admin.
+
+UID is the player ID, it is shown using `!pl` or `!list`.
+
+| Command        | Description                                                                                                                                                                                       | Example                                  |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| !connect       | (Global admin only) Connects to a RoR server. Useful in the event of a server crash.                                                                                                              | !connect                                 |
+| !disconnect    | (Global admin only) Disconnects from a RoR server.                                                                                                                                                | !disconnect                              |
+| !shutdown      | (Global admin only) Disconnects from all servers and closes the bot.                                                                                                                              | !shutdown                                |
+| !msg           | (Server admin only) Sends a message to the server. Includes your IRC username.                                                                                                                    | !msg Hello world!                        |
+| !rawmsg        | (Server admin only) Sends a message to the server as the bot.                                                                                                                                     | !rawmsg Hello world!                     |
+| !say           | (Server admin only) Sends a message as the host. Can be used to privately message players.                                                                                                        | !say message or !say UID private message |
+| !pl            | Displays player list with current vehicles                                                                                                                                                        | !pl                                      |
+| !list          | Displays a simplified player list (useful if you just need the UID)                                                                                                                               | !list                                    |
+| !warn          | (Server admin only) Sends a private warning message to a player. If no message is specified, (This is an official warning. Please read our rules using the !rules command.) will be sent instead. | !warn UID or !warn UID reason            |
+| !kick          | (Server admin only) Kicks a user.                                                                                                                                                                 | !kick UID reason                         |
+| !ban           | (Server admin only) Bans a user.                                                                                                                                                                  | !ban UID reason                          |
+| !bans          | (Server admin only) Displays current banned users.                                                                                                                                                | !bans                                    |
+| !rawmsg !unban | Unbans a user.                                                                                                                                                                                    | !rawmsg !unban UID                       |
+| !pi            | Displays info of a user.                                                                                                                                                                          | !pi UID                                  |
+| !info          | Returns server info.                                                                                                                                                                              | !info                                    |
+| !stats         | Returns various server stats. May not be accurate.                                                                                                                                                | !stats                                   |
+| !serverlist    | (Global admin only) Returns a list of servers the bot is connected to.                                                                                                                            | !serverlist                              |
+| !admins        | (Global admin only) Returns a list of users authenticated with the bot as a private message.                                                                                                      | !admins                                  |
+
