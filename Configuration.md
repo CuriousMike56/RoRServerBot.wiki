@@ -1,6 +1,9 @@
 # Table of Contents
 
+- [Table of Contents](#table-of-contents)
 - [Opening the file](#opening-the-file)
+  * [Windows](#windows)
+  * [Linux](#linux)
 - [Default configuration](#default-configuration)
 - [General](#general)
 - [IRCclient](#ircclient)

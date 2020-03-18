@@ -12,7 +12,12 @@
   * [Configuration](#configuration)
   * [Running the bot](#running-the-bot)
 - [Linux installation](#linux-installation)
+  * [Checking Python version](#checking-python-version)
+  * [Downloading the bot](#downloading-the-bot-1)
+  * [Configuration](#configuration-1)
 - [Troubleshooting](#troubleshooting)
+  * [Bot doesn't connect to IRC](#bot-doesn-t-connect-to-irc)
+  * [Bot doesn't join RoR server](#bot-doesn-t-join-ror-server)
 
 # Introduction
 
@@ -131,7 +136,7 @@ If everything has been setup correctly, after a few seconds the bot should conne
 
 # Linux installation
 
-For this tutorial I will assume you're running on a APT-based system (e.g. Ubuntu), have `sudo` (root) access and have `wget`/`unzip` installed.
+For this tutorial I will assume you're running on a APT-based system (e.g. Ubuntu), have `sudo` (root) access and have `wget`/`unzip`/`screen` installed.
 
 ## Checking Python version
 
@@ -212,7 +217,7 @@ IRC_client.py	   RoR_client.py  start_bot.bat
 irclib.py	   RoRnet.py	  truckname\ extractor
 ```
 
-Delete the zip as its no longer required:
+Delete the zip as it is no longer required:
 
 ```
 rm RoRServerBot-2020.03.zip 
@@ -221,6 +226,38 @@ rm RoRServerBot-2020.03.zip
 ## Configuration
 
 To setup the bot's configuration, see the [Configuration](https://github.com/CuriousMike56/RoRServerBot/wiki/Configuration) page. Once you're done configuring, return to this page to run the bot.
+
+## Running the bot 
+
+Since the bot will exit if the terminal is closed, we will use `screen` to keep the bot alive. 
+
+Create a screen session by typing:
+
+```
+screen -S rorbot
+```
+
+This will open a new screen session with the name `rorbot`.
+
+And finally, to run the bot type:
+
+```
+python2 -B services_start.py
+```
+
+The `-B` is important as it prevents the bot directory from being cluttered by `.pyc` files.
+
+To detach from the screen session, press `CTRL+A` then `d`.
+
+To rejoin the screen session, type `screen -r rorbot`.
+
+If the session needs be killed, press `CTRL+A` then `k`, followed by `y` to confirm.
+
+If everything has been setup correctly, after a few seconds the bot should connect to IRC (if enabled) and join the server!
+
+![RunningBotLinux](https://i.imgur.com/VO7LVTH.png)
+
+![IRC](https://i.imgur.com/OLD1ckq.png)
 
 # Troubleshooting
 
